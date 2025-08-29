@@ -1,0 +1,116 @@
+* {
+    /*box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande',
+      'Lucida Sans', Arial, sans-serif;*/
+  }
+  
+  body {
+    background: whitesmoke
+  }
+
+  .todo-app {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    background: whitesmoke;
+    text-align: center;
+    border-radius: 10px;
+    padding-bottom: 32px;
+  }
+  
+  h1 {
+    margin: 32px 0;
+    color: black;
+    font-size: 24px;
+  }
+  
+  .todo-form {
+    margin-bottom: 32px;
+  }
+  
+  .todo-input {
+    padding: 6px 10px 6px 10px;
+    border-radius: 10px;
+    border: 2px solid black;
+    outline: none;
+    width: 320px;
+    background: white;
+    color: black;
+  }
+  
+  .todo-button {
+    padding: 10px;
+    margin-left: 4px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    outline: none;
+    background: black;
+    color: #fff;
+    text-transform: capitalize;
+  }
+  
+  .todo-input.edit {
+    border: 2px solid black;
+  }
+  
+  .todo-button.edit {
+    background: black;
+    padding: 16px 22px;
+  }
+  
+  .todo-container {
+    display: flex;
+    flex-direction: row;
+    position: relative;
+  }
+  
+  .todo-row {
+    display: flex;
+    justify-content: space-between;
+    margin: 4px auto;
+    color: black;
+    background: lightblue;  
+    padding: 16px;
+    width: 90%;
+  }
+  
+  .icons {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    cursor: pointer;
+  }
+  
+  .delete-icon {
+    margin-right: 10px;
+    color: black;
+  }
+
+  .delete-all-icon {
+    color: white;
+    font-size: 24px;
+  }
+
+  .delete {
+    text-align: center;
+  }
+
+  .delete-all {
+    margin-top: 10px;
+    border-radius: 12px;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    outline: none;
+    background: black;
+    color: #fff;
+    text-transform: capitalize;
+  }
+  
+  .edit-icon {
+    margin-right: 10px;
+    color: black;
+  }
